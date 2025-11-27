@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuPav Speech Therapy & Hearing Aid Clinic | Ghaziabad</title>
+    <meta name="description" content="SuPav Speech Therapy & Hearing Aid Clinic in Ghaziabad offers comprehensive audiometry, hearing aid services, speech therapy, and more.">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="showPage('home')">
+                <div class="logo-icon">🎧</div>
+                <span>SuPav Clinic</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#" class="nav-link" data-page="services">Services</a></li>
+                <li><a href="#" class="nav-link" data-page="gallery">Gallery</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                <li><a href="#" class="nav-cta nav-link" data-page="contact">Book Now</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">☰</div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div class="page active" id="home">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="floating-elements">
+                <div class="floating-icon">🎵</div>
+                <div class="floating-icon">👂</div>
+                <div class="floating-icon">💬</div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">✨ Trusted Healthcare Partner</div>
+                    <h1>Expert Care for Your Hearing & Speech Health</h1>
+                    <p class="hero-subtitle">State-of-the-art facilities and compassionate care in Ghaziabad. Your journey to better hearing and communication starts here.</p>
+                    <div class="hero-contact">
+                        <div class="contact-icon">📞</div>
+                        <span>+91-9876-543-210</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary" onclick="showPage('contact')"><span>Get Appointment</span></a>
+                        <a href="#" class="btn btn-secondary" onclick="showPage('services')"><span>Our Services</span></a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-img-container">
+                        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=500&fit=crop" alt="Modern hearing clinic reception area with professional medical equipment">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview -->
+        <section class="services-section">
+            <div class="section-header">
+                <div class="section-badge">Our Expertise</div>
+                <h2 class="section-title">Comprehensive Services</h2>
+                <p class="section-description">We offer a complete range of hearing and speech therapy services using the latest technology and evidence-based practices.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/pure-tone.jpg" alt="Pure Tone Audiometry" />
+                    </div>
+                    <div class="service-content">
+                        <h3>Pure Tone Audiometry</h3>
+                        <p>Comprehensive hearing assessment using advanced audiometric testing to accurately determine hearing thresholds and identify patterns of hearing loss.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/bera.jpg" alt="BERA ASSR OAE" />
+                    </div>
+                    <div class="service-content">
+                        <h3>B.E.R.A/ASSR/OAE</h3>
+                        <p>Advanced electrophysiological testing for infants, children, and non-cooperative patients to assess auditory pathway function accurately.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/hearing-aid.jpg" alt="Hearing Aid Services" />
+                    </div>
+                    <div class="service-content">
+                        <h3>Hearing Aid Services</h3>
+                        <p>Complete hearing aid solutions including selection, fitting, programming, repair, and maintenance for all major brands and types.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/speech-therapy.jpg" alt="Speech Therapy" />
+                    </div>
+                    <div class="service-content">
+                        <h3>Speech Therapy</h3>
+                        <p>Evidence-based speech and language therapy for children and adults addressing articulation, fluency, voice, and communication disorders.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/tinnitus.jpg" alt="Tinnitus Management" />
+                    </div>
+                    <div class="service-content">
+                        <h3>Tinnitus Management</h3>
+                        <p>Comprehensive tinnitus evaluation and personalized treatment plans including sound therapy, counseling, and management strategies.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/diagnostic.jpg" alt="Diagnostic Testing" />
+                    </div>
+                    <div class="service-content">
+                        <h3>Diagnostic Testing</h3>
+                        <p>Complete diagnostic evaluations including impedance audiometry, speech audiometry, and specialized tests for vestibular function.</p>
+                        <a href="#" class="service-link" onclick="showPage('services')">Learn More →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="section-header">
+                <div class="section-badge">Patient Stories</div>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-description">Real experiences from families we've helped on their journey to better hearing and communication.</p>
+            </div>
+
+            <div class="testimonials-container">
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The team at SuPav Clinic changed my life. After years of struggling with hearing loss, they fitted me with the perfect hearing aids...</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Ghaziabad</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">My daughter received excellent speech therapy here. The therapist was incredibly patient...</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PS</div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Vaishali</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Professional service with state-of-the-art equipment...</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AV</div>
+                        <div class="author-info">
+                            <h4>Amit Verma</h4>
+                            <p>Indirapuram</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div class="page" id="about">
+        <section class="about-section" style="padding-top: 150px;">
+            <div class="section-header">
+                <div class="section-badge">About Us</div>
+                <h2 class="section-title">Your Trusted Healthcare Partner</h2>
+                <p class="section-description">Committed to excellence in hearing and speech care for over a decade.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image-grid">
+                    <div class="about-img large">
+                        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b" alt="">
+                    </div>
+                    <div class="about-img">
+                        <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b" alt="">
+                    </div>
+                    <div class="about-img">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54" alt="">
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Leading the Way in Hearing & Speech Healthcare</h3>
+                    <p>SuPav Speech Therapy & Hearing Aid Clinic has been serving the Ghaziabad community for over 10 years...</p>
+
+                    <div class="about-features">
+
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-text">
+                                <h4>Our Mission</h4>
+                                <p>To provide accessible, comprehensive, and compassionate hearing and speech therapy services...</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">👁️</div>
+                            <div class="feature-text">
+                                <h4>Our Vision</h4>
+                                <p>To be the leading hearing and speech healthcare provider in the region...</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">💎</div>
+                            <div class="feature-text">
+                                <h4>Our Values</h4>
+                                <p>Compassion, Excellence, Integrity, and Innovation guide everything we do...</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <a href="#" class="btn btn-primary" onclick="showPage('contact')"><span>Schedule a Visit</span></a>
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div class="page" id="services">
+        <section class="services-section" style="padding-top:150px;">
+            <div class="section-header">
+                <div class="section-badge">What We Offer</div>
+                <h2 class="section-title">Complete Hearing & Speech Solutions</h2>
+                <p class="section-description">Comprehensive diagnostic and therapeutic services for all your hearing and communication needs.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+    <div class="service-image">
+        <img src="images/pure-tone.jpg" alt="Pure Tone Audiometry">
+    </div>
+    <div class="service-content">
+        <h3>Pure Tone Audiometry</h3>
+        <p>Gold standard hearing test that determines the softest sounds you can hear...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Book Test →</a>
+    </div>
+</div>
+
+<div class="service-card">
+    <div class="service-image">
+        <img src="images/bera.jpg" alt="BERA / ASSR / OAE Testing">
+    </div>
+    <div class="service-content">
+        <h3>B.E.R.A/ASSR/OAE Testing</h3>
+        <p>Advanced electrophysiological tests perfect for infants, young children...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Book Test →</a>
+    </div>
+</div>
+
+<div class="service-card">
+    <div class="service-image">
+        <img src="images/diagnostic.jpg" alt="Hearing Aid Maintenance & Diagnostic">
+    </div>
+    <div class="service-content">
+        <h3>Hearing Aid Repair & Maintenance</h3>
+        <p>Expert repair services for all hearing aid brands and models...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Get Service →</a>
+    </div>
+</div>
+
+<div class="service-card">
+    <div class="service-image">
+        <img src="images/hearing-aid.jpg" alt="Hearing Aid Fitting">
+    </div>
+    <div class="service-content">
+        <h3>Hearing Aid Fitting & Programming</h3>
+        <p>Personalized hearing aid selection based on your hearing loss...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Get Started →</a>
+    </div>
+</div>
+
+<div class="service-card">
+    <div class="service-image">
+        <img src="images/speech-therapy.jpg" alt="Speech and Language Therapy">
+    </div>
+    <div class="service-content">
+        <h3>Speech & Language Therapy</h3>
+        <p>Comprehensive evaluation and treatment for articulation disorders...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Book Session →</a>
+    </div>
+</div>
+
+<div class="service-card">
+    <div class="service-image">
+        <img src="images/tinnitus.jpg" alt="Tinnitus Management">
+    </div>
+    <div class="service-content">
+        <h3>Tinnitus Management</h3>
+        <p>Comprehensive evaluation and personalized treatment...</p>
+        <a href="#" class="service-link" onclick="showPage('contact')">Get Help →</a>
+    </div>
+</div>
+
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Gallery Page -->
+    <div class="page" id="gallery">
+        <section class="gallery-section" style="padding-top:150px;">
+            <div class="section-header">
+                <div class="section-badge">Our Facility</div>
+                <h2 class="section-title">Modern Clinic & Equipment</h2>
+                <p class="section-description">Take a virtual tour of our state-of-the-art facility designed for your comfort and care.</p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Reception Area</h3>
+                        <p>Welcoming and comfortable</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Audiometry Room</h3>
+                        <p>State-of-the-art testing</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Speech Therapy Room</h3>
+                        <p>Child-friendly environment</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Consultation Room</h3>
+                        <p>Private and professional</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Hearing Aid Center</h3>
+                        <p>Latest technology</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=350&fit=crop" alt="">
+                    <div class="gallery-overlay">
+                        <h3>Waiting Area</h3>
+                        <p>Relaxing space</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div class="page" id="contact">
+        <section class="contact-section" style="padding-top:150px;">
+            <div class="section-header">
+                <div class="section-badge">Get In Touch</div>
+                <h2 class="section-title">Contact Us Today</h2>
+                <p class="section-description">We're here to answer your questions and schedule your appointment.</p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <div class="info-icon">📍</div>
+                            <h3>Visit Us</h3>
+                        </div>
+                        <p>123 Medical Complex, Vaishali<br>Sector 4, Ghaziabad<br>Uttar Pradesh 201012<br>India</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <div class="info-icon">📞</div>
+                            <h3>Call Us</h3>
+                        </div>
+                        <p>Main: +91-9876-543-210<br>Appointments: +91-9876-543-211<br>Emergency: +91-9876-543-212</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <div class="info-icon">✉️</div>
+                            <h3>Email Us</h3>
+                        </div>
+                        <p>info@supavclinic.com<br>appointments@supavclinic.com<br>support@supavclinic.com</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <div class="info-icon">🕐</div>
+                            <h3>Opening Hours</h3>
+                        </div>
+                        <p>Monday - Saturday<br>9:00 AM - 7:00 PM<br><br>Sunday<br>10:00 AM - 2:00 PM</p>
+                    </div>
+
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3 style="margin-bottom: 1.5rem;">Book an Appointment</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name *</label>
+                            <input type="text" id="fname" required placeholder="Enter first name">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name *</label>
+                            <input type="text" id="lname" required placeholder="Enter last name">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="+91-XXXX-XXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="your@email.com">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Required *</label>
+                        <select id="service" required>
+                            <option value="">Select a service</option>
+                            <option value="audiometry">Pure Tone Audiometry</option>
+                            <option value="bera">B.E.R.A/ASSR/OAE Testing</option>
+                            <option value="hearing-aid">Hearing Aid Fitting</option>
+                            <option value="repair">Hearing Aid Repair</option>
+                            <option value="speech">Speech Therapy</option>
+                            <option value="tinnitus">Tinnitus Management</option>
+                            <option value="pediatric">Pediatric Services</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" placeholder="Tell us about your concerns or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Book Appointment</button>
+                </form>
+
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+
+            <div class="footer-section">
+                <h3>SuPav Clinic</h3>
+                <p>Leading provider of hearing and speech therapy services in Ghaziabad...</p>
+                <div class="social-links">
+    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+</div>
+
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#" onclick="showPage('home')">Home</a>
+                <a href="#" onclick="showPage('about')">About Us</a>
+                <a href="#" onclick="showPage('services')">Services</a>
+                <a href="#" onclick="showPage('gallery')">Gallery</a>
+                <a href="#" onclick="showPage('contact')">Contact</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="#" onclick="showPage('services')">Audiometry Testing</a>
+                <a href="#" onclick="showPage('services')">Hearing Aid Services</a>
+                <a href="#" onclick="showPage('services')">Speech Therapy</a>
+                <a href="#" onclick="showPage('services')">Tinnitus Management</a>
+                <a href="#" onclick="showPage('services')">Pediatric Care</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 Vaishali, Ghaziabad, UP</p>
+                <p>📞 +91-9876-543-210</p>
+                <p>✉️ info@supavclinic.com</p>
+                <p>🕐 Mon-Sat: 9AM-7PM</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 SuPav Speech Therapy & Hearing Aid Clinic. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "SuPav Speech Therapy & Hearing Aid Clinic",
+        "description": "Expert hearing and speech therapy services in Ghaziabad",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Medical Complex, Vaishali",
+            "addressLocality": "Ghaziabad",
+            "addressRegion": "Uttar Pradesh",
+            "postalCode": "201012",
+            "addressCountry": "IN"
+        },
+        "telephone": "+91-9876-543-210",
+        "email": "info@supavclinic.com"
+    }
+    </script>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
